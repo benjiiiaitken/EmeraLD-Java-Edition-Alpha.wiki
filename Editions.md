@@ -1,4 +1,4 @@
-## Edition:
+## Editions
 1. Java edition Alpha: https://github.com/benjiiiaitken/EmeraLD-Java-Edition-Alpha
 2. Java edition Beta: IN DEVELOPMENT
 3. Java edition: IN DEVELOPMENT
