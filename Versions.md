@@ -42,3 +42,12 @@ Added RotY to debug info and more i forgor.
 
 #a0.13.8
 Made it so you can look around with your mouse.
+
+#a0.14.0
+nothin much
+
+#a1.0.0s
+very difference 🆒 with stuff like rainbow and HELL mode
+
+#a2.0.0s
+only one version for this are out!, check here later.
